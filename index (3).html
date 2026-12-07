@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>The View From Floor 12</title>
+  <meta name="description" content="A fogged window onto one Shanghai evening. Wipe the glass, change day and night, and notice the empty spot on the sill.">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect x='12' y='12' width='76' height='76' rx='8' fill='%2325273b'/><rect x='24' y='24' width='52' height='52' fill='%239fd0f5'/><rect x='48' y='24' width='4' height='52' fill='%2325273b'/></svg>">
+
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+  <main>
+    <header>
+      <h1>The View From Floor 12</h1>
+      <p class="subtitle">A window in Shanghai. Wipe the fog, then change the time of day.</p>
+    </header>
+
+    <canvas id="scene"
+      aria-label="A fogged window looking out over the Shanghai skyline. A mug, a plant and a metro card sit on the sill, next to an empty dashed spot."></canvas>
+
+    <p id="note">Move across the glass to wipe off the fog.</p>
+
+    <div class="toggle-row">
+      <button id="toggle" onclick="toggleDayNight()">Switch to day</button>
+    </div>
+
+    <div class="buttons">
+      <button onclick="showNote('mug')">The mug</button>
+      <button onclick="showNote('plant')">The plant</button>
+      <button onclick="showNote('card')">The metro card</button>
+      <button onclick="showNote('empty')">The empty spot</button>
+    </div>
+
+    <section class="about">
+      <h2>About this piece</h2>
+      <p>This is the window of my dorm room on the twelfth floor in Shanghai. The ordinary parts of a student's life are the first things we forget, and the internet only ever shows a frame of someone's reality, never the reality itself.</p>
+      <p>Wipe the fog to look out. Click the sun or moon to change the time of day, and click the things on the sill to hear small stories. The fog slowly returns, so you have to keep looking to keep seeing.</p>
+      <p>One spot on the sill is empty. What belongs there is not online. It is sealed in my time capsule, and I will put it in its place when I open the box.</p>
+    </section>
+
+    <footer>
+      <p>Project B · Interactive Internet Art · Creative Coding Lab</p>
+    </footer>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>

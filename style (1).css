@@ -1,0 +1,112 @@
+body {
+  margin: 0;
+  background: #15162a;
+  color: #e9e7f2;
+  font-family: "Helvetica Neue", Helvetica, Arial, "PingFang SC", sans-serif;
+  line-height: 1.6;
+}
+
+main {
+  max-width: 880px;
+  margin: 0 auto;
+  padding: 24px 16px 40px;
+}
+
+header {
+  text-align: center;
+  margin-bottom: 16px;
+}
+
+h1 {
+  margin: 0 0 4px;
+  font-size: 2.2rem;
+  font-weight: 600;
+}
+
+.subtitle {
+  margin: 0;
+  color: #a6a4bd;
+}
+
+canvas {
+  display: block;
+  width: 100%;
+  height: auto;
+  border-radius: 10px;
+  box-shadow: 0 12px 40px rgba(0, 0, 0, 0.45);
+  cursor: crosshair;
+  touch-action: none;
+}
+
+#note {
+  min-height: 3.2em;
+  margin: 16px 8px 8px;
+  text-align: center;
+  font-size: 1.1rem;
+}
+
+.buttons {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  justify-content: center;
+}
+
+button {
+  font: inherit;
+  color: #e9e7f2;
+  background: transparent;
+  border: 1px solid #a6a4bd;
+  border-radius: 999px;
+  padding: 6px 14px;
+  cursor: pointer;
+}
+
+button:hover {
+  border-color: #ffd36b;
+  color: #ffd36b;
+}
+
+#toggle {
+  background: #ffd36b;
+  border-color: #ffd36b;
+  color: #1d1a10;
+  font-weight: 600;
+  padding: 10px 24px;
+}
+
+#toggle:hover {
+  background: #ffe39a;
+  border-color: #ffe39a;
+  color: #1d1a10;
+}
+
+.toggle-row {
+  text-align: center;
+  margin-bottom: 14px;
+}
+
+.about {
+  max-width: 640px;
+  margin: 36px auto 0;
+  padding-top: 24px;
+  border-top: 1px solid #2f3150;
+}
+
+.about h2 {
+  margin: 0 0 8px;
+  font-size: 1.1rem;
+  font-weight: 600;
+}
+
+.about p {
+  margin: 0 0 12px;
+  color: #cfcde0;
+}
+
+footer {
+  margin-top: 32px;
+  text-align: center;
+  color: #7c7a96;
+  font-size: 0.85rem;
+}
